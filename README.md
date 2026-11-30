@@ -1,2 +1,2 @@
-# proyecto-integrativo-ime-har
+# proyecto-integrativo-imu-har
 Reconocimiento de actividades de muñeca con sensor WT9011DCL y Machine Learning
